@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # House Rent Application
 
 A complete House Rent application developed using a React (Vite) frontend and an Express (SQLite) backend. Features include secure authentication, property listings, bookings, and an Admin dashboard.
@@ -73,3 +74,7 @@ The application handles two sets of user roles securely.
 # HouseRent
 It is a full-stack web application designed to simplify the process of searching, listing, and booking rental properties. The platform connects property owners and allowing users to easily browse available houses, view details, and make booking requests online. 
 >>>>>>> a573bb6bd96df2a27e60af22d23053c7b78fb332
+=======
+# House-Rent-Management
+House Hunt is a House Rent Management System built using React.js, Node.js, Express.js, and MongoDB. It allows users to register, log in, and manage rental properties and bookings through a dashboard. The system includes property and booking panels with a clean interface for efficient rental management.
+>>>>>>> c0b4c9d5c0b40955b4913821e35e58e503506599
